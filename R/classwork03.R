@@ -7,6 +7,10 @@
 #' * [cw03_q1]: Question 1 | (Latent) mixtures strike back!
 #' * [cw03_q2a]: Question 2a | Dalla serie temporale al vettore W
 #' * [cw03_q2b]: Question 2b | Confronto multivariato + test di permutazione
+#' * [cw03_sintesi]: versione breve, passi 0-7 con il codice e cosa scrivere
+#' * [cw03_formule]: formule chiave
+#' * [cw03_controlli]: controlli, errori comuni in R, adattamento ai dati veri
+#' * [cw02_strumenti]: strumenti del Classwork 2 (CLR, grafi, Fisher, Bonferroni)
 #'
 #' @details
 #'

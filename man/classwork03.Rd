@@ -14,6 +14,10 @@ Brains, Different Stories. Versione "passo passo" (didattica).
 \item \link{cw03_q1}: Question 1 | (Latent) mixtures strike back!
 \item \link{cw03_q2a}: Question 2a | Dalla serie temporale al vettore W
 \item \link{cw03_q2b}: Question 2b | Confronto multivariato + test di permutazione
+\item \link{cw03_sintesi}: versione breve, passi 0-7 con il codice e cosa scrivere
+\item \link{cw03_formule}: formule chiave
+\item \link{cw03_controlli}: controlli, errori comuni in R, adattamento ai dati veri
+\item \link{cw02_strumenti}: strumenti del Classwork 2 (CLR, grafi, Fisher, Bonferroni)
 }
 }
 \section{Come usarlo}{

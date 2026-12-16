@@ -15,6 +15,10 @@ Le pagine disponibili:
 \item \link{cw03_q1}: Question 1, misture, confondenti e paradosso di Simpson
 \item \link{cw03_q2a}: Question 2a, dalla serie temporale al vettore W
 \item \link{cw03_q2b}: Question 2b, confronto multivariato e test di permutazione
+\item \link{cw03_sintesi}: versione breve, passi 0-7 con il codice e cosa scrivere
+\item \link{cw03_formule}: formule chiave
+\item \link{cw03_controlli}: controlli, errori comuni in R, adattamento ai dati veri
+\item \link{cw02_strumenti}: strumenti del Classwork 2 (CLR, grafi, Fisher, Bonferroni)
 }
 }
 \author{

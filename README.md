@@ -21,6 +21,10 @@ help(package = "mieiappunti")   # indice di tutte le pagine
 ?cw03_q1
 ?cw03_q2a
 ?cw03_q2b
+?cw03_sintesi                   # versione breve, passi 0-7
+?cw03_formule
+?cw03_controlli                 # errori comuni e dati veri
+?cw02_strumenti                 # Classwork 2
 ```
 
 ## Aggiungere o modificare una pagina
