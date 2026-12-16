@@ -1,0 +1,10 @@
+Package: mieiappunti
+Title: Appunti Condivisi del Gruppo
+Version: 0.1.0
+Authors@R: person("Giovanni Mauro", "Altera", email = "GiovanniMauroAltera@users.noreply.github.com", role = c("aut", "cre"))
+Description: Appunti del gruppo consultabili dall'help di R. Contiene il
+    Classwork 03 di Fundamentals of Statistical Learning spiegato passo passo.
+Encoding: UTF-8
+Language: it
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
