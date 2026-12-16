@@ -16,7 +16,7 @@
 #' * **IC**: stima +/- `z_{1-alpha/2} * se`; `z_0.975 = 1.96` (`qnorm(0.975)`).
 #'   Bonferroni: `alpha* = alpha/m`.
 #' * **p-value di permutazione** = `#{T* >= t_obs} / R` (oppure
-#'   `(1 + #{T* >= t_obs}) / (R + 1)`).
+#'   `(1 + #{T* >= t_obs}) / (R + 1)`, da usare se la prima dà 0).
 #' * **p-value minimo di permutazione** = 1/(numero di permutazioni distinte):
 #'     * senza strati: `1/choose(n, n1)` (ma `2/choose(n, n1)` se `n1 = n2` e T
 #'       simmetrica);

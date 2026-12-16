@@ -19,7 +19,7 @@ normale con media \code{h(rho)} e varianza \code{1/(n-3)}.
 \item \strong{IC}: stima +/- \verb{z_\{1-alpha/2\} * se}; \code{z_0.975 = 1.96} (\code{qnorm(0.975)}).
 Bonferroni: \verb{alpha* = alpha/m}.
 \item \strong{p-value di permutazione} = \verb{#\{T* >= t_obs\} / R} (oppure
-\verb{(1 + #\{T* >= t_obs\}) / (R + 1)}).
+\verb{(1 + #\{T* >= t_obs\}) / (R + 1)}, da usare se la prima dà 0).
 \item \strong{p-value minimo di permutazione} = 1/(numero di permutazioni distinte):
 \itemize{
 \item senza strati: \code{1/choose(n, n1)} (ma \code{2/choose(n, n1)} se \code{n1 = n2} e T

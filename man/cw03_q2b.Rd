@@ -94,6 +94,12 @@ set.seed(2026)
 perm_cov <- replicate(R, T_cov(Wm, sample(L)))
 p_cov <- mean(perm_cov >= t_obs_cov); p_cov
 # (versione "conservativa" spesso usata: (1 + #\{T* >= t_obs\}) / (R + 1))
+# ATTENZIONE: con mean(...) il p-value Monte Carlo puo' uscire 0. In quel caso
+# non scrivere "p = 0": usa la versione con il +1, che e' sempre >= 1/(R + 1).
+# Vale anche per perm_strat e perm_site piu' sotto.
+(1 + sum(perm_mean   >= t_obs_mean))   / (R + 1)
+(1 + sum(perm_energy >= t_obs_energy)) / (R + 1)
+(1 + sum(perm_cov    >= t_obs_cov))    / (R + 1)
 
 hist(perm_energy, breaks = 30, col = "orchid", border = "white",
      main = "Distribuzione di permutazione (energy distance)",
