@@ -307,7 +307,9 @@ abline(v = t_obs_energy, col = "red", lwd = 3)
 
 # Con 8 soggetti (4 vs 4) le permutazioni DISTINTE sono solo choose(8,4) = 70:
 choose(nrow(Wm), sum(L == unique(L)[1]))   # generico: n. persone del 1o gruppo
-# -> il p-value piu' piccolo possibile e' circa 1/70 = 0.014: pochissima
+# Con gruppi UGUALI (4 vs 4) scambiare del tutto i due gruppi lascia T identica:
+# ogni valore di T compare (almeno) 2 volte tra le 70 permutazioni.
+# -> il p-value piu' piccolo possibile e' 2/70 = 0.029 (non 1/70): pochissima
 #    informazione. In classe, con piu' soggetti, il test e' molto piu' utile.
 
 # PASSO 2b.3 | Il design conta: permutare DENTRO i siti ---------------------
